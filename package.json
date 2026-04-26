@@ -1,0 +1,11 @@
+{
+  "name": "opencode-cc-agents",
+  "version": "0.1.0",
+  "description": "OpenCode plugin: load Claude Code agents from ~/.claude/agents/ at startup",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "license": "MIT"
+}
